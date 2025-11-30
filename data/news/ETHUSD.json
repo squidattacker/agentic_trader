@@ -1,0 +1,12 @@
+[
+  {"date": "2024-04-10", "polarity": "down", "strength": 0.4, "risk_sentiment": "risk_off", "notes": "Staking unlock rotation"},
+  {"date": "2024-04-14", "polarity": "neutral", "strength": 0.35, "risk_sentiment": "neutral", "notes": "Fees normalize"},
+  {"date": "2024-04-15", "polarity": "up", "strength": 0.85, "risk_sentiment": "risk_on", "notes": "ETF chatter resumes"},
+  {"date": "2024-04-16", "polarity": "up", "strength": 0.95, "risk_sentiment": "risk_on", "notes": "L2 TVL surge"},
+  {"date": "2024-04-17", "polarity": "up", "strength": 0.9, "risk_sentiment": "risk_on", "notes": "Major stablecoin integration"},
+  {"date": "2024-04-18", "polarity": "up", "strength": 0.88, "risk_sentiment": "risk_on", "notes": "Dev upgrade locked"},
+  {"date": "2024-04-19", "polarity": "down", "strength": 0.7, "risk_sentiment": "risk_off", "notes": "Whales derisk"},
+  {"date": "2024-04-20", "polarity": "down", "strength": 0.55, "risk_sentiment": "risk_off", "notes": "Gas spike sparks worry"},
+  {"date": "2024-04-21", "polarity": "neutral", "strength": 0.5, "risk_sentiment": "neutral", "notes": "Sideways awaiting rollups"},
+  {"date": "2024-04-22", "polarity": "up", "strength": 0.6, "risk_sentiment": "risk_on", "notes": "VC fund reloads"}
+]

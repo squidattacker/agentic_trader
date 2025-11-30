@@ -1,0 +1,20 @@
+symbol: BTCUSD
+lookback_days: 14
+similar_days: 5
+heat_threshold: 0.6
+max_recent_plans: 10
+momentum_weight: 0.05
+volatility_weight: 0.05
+regime_weight: 0.38575384615384617
+results_weight: 0.4
+feedback_weight: 1.0
+news_weight: 0.2
+social_weight: 0.18
+social_volume_weight: 0.05
+data_sources:
+  - M1
+  - M5
+  - M15
+  - H1
+  - H4
+  - D1

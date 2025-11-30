@@ -1,0 +1,8 @@
+symbol: BTCUSD
+lookback_days: 14
+similar_days: 5
+heat_threshold: 0.01
+max_recent_plans: 10
+news_weight: 0.1
+social_weight: 0.35
+social_volume_weight: 0.08

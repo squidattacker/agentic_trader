@@ -1,0 +1,7 @@
+[project]
+name = "agentic-trader"
+version = "0.1.0"
+description = "Context-engineered trading assistant that learns from local files"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []

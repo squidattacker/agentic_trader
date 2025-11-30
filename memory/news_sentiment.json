@@ -1,0 +1,203 @@
+[
+  {
+    "symbol": "BTCUSD",
+    "date": "2025-11-29",
+    "polarity": "up",
+    "strength": 0.9,
+    "risk_sentiment": "risk_on",
+    "notes": "FOMC dovish shift"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-14",
+    "polarity": "neutral",
+    "strength": 0.3,
+    "risk_sentiment": "neutral",
+    "notes": "Weekend consolidation",
+    "source": "local_news"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-10",
+    "polarity": "neutral",
+    "strength": 0.2,
+    "risk_sentiment": "neutral",
+    "notes": "bootstrapped"
+  },
+  {
+    "symbol": "ETHUSD",
+    "date": "2025-11-29",
+    "polarity": "up",
+    "strength": 0.9,
+    "risk_sentiment": "risk_on",
+    "notes": "FOMC dovish shift"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-13",
+    "polarity": "up",
+    "strength": 0.72,
+    "risk_sentiment": "risk_on",
+    "notes": "ETF inflows accelerate",
+    "source": "local_news"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-01",
+    "polarity": "up",
+    "strength": 0.9,
+    "risk_sentiment": "risk_on",
+    "notes": "FOMC dovish shift"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-02",
+    "polarity": "up",
+    "strength": 0.9,
+    "risk_sentiment": "risk_on",
+    "notes": "FOMC dovish shift"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-03",
+    "polarity": "up",
+    "strength": 0.9,
+    "risk_sentiment": "risk_on",
+    "notes": "FOMC dovish shift"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-04",
+    "polarity": "up",
+    "strength": 0.9,
+    "risk_sentiment": "risk_on",
+    "notes": "FOMC dovish shift"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-05",
+    "polarity": "up",
+    "strength": 0.9,
+    "risk_sentiment": "risk_on",
+    "notes": "FOMC dovish shift"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-06",
+    "polarity": "up",
+    "strength": 0.9,
+    "risk_sentiment": "risk_on",
+    "notes": "FOMC dovish shift"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-07",
+    "polarity": "up",
+    "strength": 0.9,
+    "risk_sentiment": "risk_on",
+    "notes": "FOMC dovish shift"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-08",
+    "polarity": "up",
+    "strength": 0.9,
+    "risk_sentiment": "risk_on",
+    "notes": "FOMC dovish shift"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-09",
+    "polarity": "up",
+    "strength": 0.9,
+    "risk_sentiment": "risk_on",
+    "notes": "FOMC dovish shift"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-11",
+    "polarity": "up",
+    "strength": 0.9,
+    "risk_sentiment": "risk_on",
+    "notes": "FOMC dovish shift"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-12",
+    "polarity": "up",
+    "strength": 0.9,
+    "risk_sentiment": "risk_on",
+    "notes": "FOMC dovish shift"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-15",
+    "polarity": "up",
+    "strength": 0.95,
+    "risk_sentiment": "risk_on",
+    "notes": "Spot ETF approvals expand",
+    "source": "local_news"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-16",
+    "polarity": "up",
+    "strength": 1.0,
+    "risk_sentiment": "risk_on",
+    "notes": "Sovereign fund buys BTC",
+    "source": "local_news"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-17",
+    "polarity": "up",
+    "strength": 0.88,
+    "risk_sentiment": "risk_on",
+    "notes": "Mega-cap tech treasury allocation",
+    "source": "local_news"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-18",
+    "polarity": "up",
+    "strength": 0.92,
+    "risk_sentiment": "risk_on",
+    "notes": "Hashrate record & supply shock",
+    "source": "local_news"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-19",
+    "polarity": "down",
+    "strength": 0.65,
+    "risk_sentiment": "risk_off",
+    "notes": "Profit-taking hits derivatives",
+    "source": "local_news"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-20",
+    "polarity": "down",
+    "strength": 0.75,
+    "risk_sentiment": "risk_off",
+    "notes": "Exchange hack rumors",
+    "source": "local_news"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-21",
+    "polarity": "neutral",
+    "strength": 0.45,
+    "risk_sentiment": "neutral",
+    "notes": "Market digests weekend news",
+    "source": "local_news"
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2025-11-30",
+    "polarity": "up",
+    "strength": 0.9,
+    "risk_sentiment": "risk_on",
+    "notes": "FOMC dovish shift"
+  }
+]

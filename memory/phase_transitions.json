@@ -1,0 +1,65 @@
+[
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-11",
+    "heat": 0.3833,
+    "delta_heat": 0.3012,
+    "next_change": 0.00968,
+    "dominant_latent": {
+      "name": "news",
+      "value": 0.18000000000000002
+    },
+    "components": {
+      "momentum": 0.0015,
+      "volatility": 0.0034,
+      "news": 0.18,
+      "social": 0.0709,
+      "social_volume": 0.0075,
+      "regime": 0.12,
+      "results": 0.0,
+      "feedback": 0.0
+    }
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-03",
+    "heat": 0.4166,
+    "delta_heat": 0.1507,
+    "next_change": 0.00445,
+    "dominant_latent": {
+      "name": "news",
+      "value": 0.18000000000000002
+    },
+    "components": {
+      "momentum": 0.0042,
+      "volatility": 0.004,
+      "news": 0.18,
+      "social": 0.0709,
+      "social_volume": 0.0075,
+      "regime": 0.15,
+      "results": 0.0,
+      "feedback": 0.0
+    }
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2024-04-12",
+    "heat": 0.5065,
+    "delta_heat": 0.1233,
+    "next_change": 0.00554,
+    "dominant_latent": {
+      "name": "regime",
+      "value": 0.24
+    },
+    "components": {
+      "momentum": 0.0044,
+      "volatility": 0.0037,
+      "news": 0.18,
+      "social": 0.0709,
+      "social_volume": 0.0075,
+      "regime": 0.24,
+      "results": 0.0,
+      "feedback": 0.0
+    }
+  }
+]

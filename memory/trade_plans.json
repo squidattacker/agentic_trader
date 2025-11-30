@@ -1,0 +1,600 @@
+[
+  {
+    "symbol": "BTCUSD",
+    "date": "2025-11-29",
+    "heat_score": 0.17472500000000002,
+    "plan": {
+      "plan_id": "BTCUSD-2025-11-29-75cb68",
+      "symbol": "BTCUSD",
+      "date": "2025-11-29",
+      "direction": "short",
+      "entry": 24160.1,
+      "stop": 43289.87,
+      "target": -6447.53,
+      "confidence": 0.17,
+      "context": {
+        "trend": "bear",
+        "volatility": 0.052,
+        "momentum": -0.6705,
+        "news": {
+          "symbol": "BTCUSD",
+          "date": "2025-11-29",
+          "polarity": "up",
+          "strength": 0.9,
+          "risk_sentiment": "risk_on",
+          "notes": "FOMC dovish shift"
+        },
+        "similar_days": [
+          {
+            "date": "2024-04-09",
+            "regime_label": "bear_vol_low",
+            "momentum": -0.0095,
+            "volatility": 0.0173,
+            "range_position": 0.1641,
+            "trend": "bear"
+          },
+          {
+            "date": "2024-04-10",
+            "regime_label": "bear_vol_low",
+            "momentum": -0.0078,
+            "volatility": 0.0163,
+            "range_position": 0.3083,
+            "trend": "bear"
+          },
+          {
+            "date": "2024-04-11",
+            "regime_label": "bear_vol_low",
+            "momentum": -0.0033,
+            "volatility": 0.0134,
+            "range_position": 0.3265,
+            "trend": "bear"
+          },
+          {
+            "date": "2024-04-13",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0055,
+            "volatility": 0.0132,
+            "range_position": 0.5612,
+            "trend": "bull"
+          },
+          {
+            "date": "2024-04-06",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0056,
+            "volatility": 0.0128,
+            "range_position": 0.6596,
+            "trend": "bull"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2025-11-29",
+    "heat_score": 0.07636999999999994,
+    "plan": {
+      "plan_id": "BTCUSD-2025-11-29-f3222e",
+      "symbol": "BTCUSD",
+      "date": "2025-11-29",
+      "direction": "short",
+      "entry": 24310.87,
+      "stop": 43382.6,
+      "target": -6203.9,
+      "confidence": 0.1,
+      "context": {
+        "trend": "bear",
+        "volatility": 0.0685,
+        "momentum": -0.6685,
+        "news": {
+          "symbol": "BTCUSD",
+          "date": "2025-11-29",
+          "polarity": "up",
+          "strength": 0.9,
+          "risk_sentiment": "risk_on",
+          "notes": "FOMC dovish shift"
+        },
+        "similar_days": [
+          {
+            "date": "2024-04-02",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0058,
+            "volatility": 0.0197,
+            "range_position": 0.8,
+            "trend": "bull"
+          },
+          {
+            "date": "2024-04-12",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0097,
+            "volatility": 0.0149,
+            "range_position": 0.8364,
+            "trend": "bull"
+          },
+          {
+            "date": "2024-04-05",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0125,
+            "volatility": 0.0171,
+            "range_position": 0.848,
+            "trend": "bull"
+          },
+          {
+            "date": "2024-04-03",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0094,
+            "volatility": 0.016,
+            "range_position": 0.8609,
+            "trend": "bull"
+          },
+          {
+            "date": "2024-04-07",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0067,
+            "volatility": 0.0142,
+            "range_position": 0.7238,
+            "trend": "bull"
+          }
+        ],
+        "social": {
+          "symbol": "BTCUSD",
+          "date": "2025-11-29",
+          "polarity": "up",
+          "strength": 0.394,
+          "score": 0.394,
+          "mention_volume": 3,
+          "volume_score": 0.15,
+          "top_keywords": [
+            "btc",
+            "bears",
+            "getting",
+            "rekt",
+            "liquidity"
+          ],
+          "notes": "BTC bears getting rekt, liquidity squeeze incoming. Funding green again!",
+          "source": "social_stream"
+        }
+      }
+    }
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2025-11-29",
+    "heat_score": 0.07032000000000005,
+    "plan": {
+      "plan_id": "BTCUSD-2025-11-29-22e8bb",
+      "symbol": "BTCUSD",
+      "date": "2025-11-29",
+      "direction": "short",
+      "entry": 24414.3,
+      "stop": 43446.22,
+      "target": -6036.77,
+      "confidence": 0.1,
+      "context": {
+        "trend": "bear",
+        "volatility": 0.1209,
+        "momentum": -0.6671,
+        "news": {
+          "symbol": "BTCUSD",
+          "date": "2025-11-29",
+          "polarity": "up",
+          "strength": 0.9,
+          "risk_sentiment": "risk_on",
+          "notes": "FOMC dovish shift"
+        },
+        "similar_days": [
+          {
+            "date": "2024-04-13",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0055,
+            "volatility": 0.0132,
+            "range_position": 0.5612,
+            "trend": "bull"
+          },
+          {
+            "date": "2024-04-06",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0056,
+            "volatility": 0.0128,
+            "range_position": 0.6596,
+            "trend": "bull"
+          },
+          {
+            "date": "2024-04-04",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0045,
+            "volatility": 0.0159,
+            "range_position": 0.7043,
+            "trend": "bull"
+          },
+          {
+            "date": "2024-04-07",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0067,
+            "volatility": 0.0142,
+            "range_position": 0.7238,
+            "trend": "bull"
+          },
+          {
+            "date": "2024-04-02",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0058,
+            "volatility": 0.0197,
+            "range_position": 0.8,
+            "trend": "bull"
+          }
+        ],
+        "social": {
+          "symbol": "BTCUSD",
+          "date": "2025-11-29",
+          "polarity": "up",
+          "strength": 0.394,
+          "score": 0.394,
+          "mention_volume": 3,
+          "volume_score": 0.15,
+          "top_keywords": [
+            "btc",
+            "bears",
+            "getting",
+            "rekt",
+            "liquidity"
+          ],
+          "notes": "BTC bears getting rekt, liquidity squeeze incoming. Funding green again!",
+          "source": "social_stream"
+        }
+      }
+    }
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2025-11-29",
+    "heat_score": 0.75542,
+    "plan": {
+      "plan_id": "BTCUSD-2025-11-29-6ef697",
+      "symbol": "BTCUSD",
+      "date": "2025-11-29",
+      "direction": "short",
+      "entry": 24126.85,
+      "stop": 43269.42,
+      "target": -6501.26,
+      "confidence": 0.76,
+      "context": {
+        "trend": "bear",
+        "volatility": 0.0602,
+        "momentum": -0.671,
+        "news": {
+          "symbol": "BTCUSD",
+          "date": "2025-11-29",
+          "polarity": "up",
+          "strength": 0.9,
+          "risk_sentiment": "risk_on",
+          "notes": "FOMC dovish shift"
+        },
+        "similar_days": [
+          {
+            "date": "2024-04-11",
+            "regime_label": "bear_vol_low",
+            "momentum": -0.0033,
+            "volatility": 0.0134,
+            "range_position": 0.3265,
+            "trend": "bear"
+          },
+          {
+            "date": "2024-04-10",
+            "regime_label": "bear_vol_low",
+            "momentum": -0.0078,
+            "volatility": 0.0163,
+            "range_position": 0.3083,
+            "trend": "bear"
+          },
+          {
+            "date": "2024-04-13",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0055,
+            "volatility": 0.0132,
+            "range_position": 0.5612,
+            "trend": "bull"
+          },
+          {
+            "date": "2024-04-09",
+            "regime_label": "bear_vol_low",
+            "momentum": -0.0095,
+            "volatility": 0.0173,
+            "range_position": 0.1641,
+            "trend": "bear"
+          },
+          {
+            "date": "2024-04-06",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0056,
+            "volatility": 0.0128,
+            "range_position": 0.6596,
+            "trend": "bull"
+          }
+        ],
+        "social": {
+          "symbol": "BTCUSD",
+          "date": "2025-11-29",
+          "polarity": "up",
+          "strength": 0.394,
+          "score": 0.394,
+          "mention_volume": 3,
+          "volume_score": 0.15,
+          "top_keywords": [
+            "btc",
+            "bears",
+            "getting",
+            "rekt",
+            "liquidity"
+          ],
+          "notes": "BTC bears getting rekt, liquidity squeeze incoming. Funding green again!",
+          "source": "social_stream"
+        }
+      }
+    }
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2025-11-29",
+    "heat_score": 0.6397999999999999,
+    "plan": {
+      "plan_id": "BTCUSD-2025-11-29-739f2d",
+      "symbol": "BTCUSD",
+      "date": "2025-11-29",
+      "direction": "short",
+      "entry": 24610.08,
+      "stop": 43566.64,
+      "target": -5720.42,
+      "confidence": 0.64,
+      "context": {
+        "trend": "bear",
+        "volatility": 0.0896,
+        "momentum": -0.6644,
+        "news": {
+          "symbol": "BTCUSD",
+          "date": "2025-11-29",
+          "polarity": "up",
+          "strength": 0.9,
+          "risk_sentiment": "risk_on",
+          "notes": "FOMC dovish shift"
+        },
+        "similar_days": [
+          {
+            "date": "2024-04-13",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0055,
+            "volatility": 0.0132,
+            "range_position": 0.5612,
+            "trend": "bull"
+          },
+          {
+            "date": "2024-04-06",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0056,
+            "volatility": 0.0128,
+            "range_position": 0.6596,
+            "trend": "bull"
+          },
+          {
+            "date": "2024-04-04",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0045,
+            "volatility": 0.0159,
+            "range_position": 0.7043,
+            "trend": "bull"
+          },
+          {
+            "date": "2024-04-07",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0067,
+            "volatility": 0.0142,
+            "range_position": 0.7238,
+            "trend": "bull"
+          },
+          {
+            "date": "2024-04-11",
+            "regime_label": "bear_vol_low",
+            "momentum": -0.0033,
+            "volatility": 0.0134,
+            "range_position": 0.3265,
+            "trend": "bear"
+          }
+        ],
+        "social": {
+          "symbol": "BTCUSD",
+          "date": "2025-11-29",
+          "polarity": "up",
+          "strength": 0.394,
+          "score": 0.394,
+          "mention_volume": 3,
+          "volume_score": 0.15,
+          "top_keywords": [
+            "btc",
+            "bears",
+            "getting",
+            "rekt",
+            "liquidity"
+          ],
+          "notes": "BTC bears getting rekt, liquidity squeeze incoming. Funding green again!",
+          "source": "social_stream"
+        }
+      }
+    }
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2025-11-29",
+    "heat_score": 0.7644249999999999,
+    "plan": {
+      "plan_id": "BTCUSD-2025-11-29-318c30",
+      "symbol": "BTCUSD",
+      "date": "2025-11-29",
+      "direction": "short",
+      "entry": 25195.23,
+      "stop": 43926.57,
+      "target": -4774.92,
+      "confidence": 0.76,
+      "context": {
+        "trend": "bear",
+        "volatility": 0.1225,
+        "momentum": -0.6564,
+        "news": {
+          "symbol": "BTCUSD",
+          "date": "2025-11-29",
+          "polarity": "up",
+          "strength": 0.9,
+          "risk_sentiment": "risk_on",
+          "notes": "FOMC dovish shift"
+        },
+        "similar_days": [
+          {
+            "date": "2024-04-09",
+            "regime_label": "bear_vol_low",
+            "momentum": -0.0095,
+            "volatility": 0.0173,
+            "range_position": 0.1641,
+            "trend": "bear"
+          },
+          {
+            "date": "2024-04-10",
+            "regime_label": "bear_vol_low",
+            "momentum": -0.0078,
+            "volatility": 0.0163,
+            "range_position": 0.3083,
+            "trend": "bear"
+          },
+          {
+            "date": "2024-04-11",
+            "regime_label": "bear_vol_low",
+            "momentum": -0.0033,
+            "volatility": 0.0134,
+            "range_position": 0.3265,
+            "trend": "bear"
+          },
+          {
+            "date": "2024-04-13",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0055,
+            "volatility": 0.0132,
+            "range_position": 0.5612,
+            "trend": "bull"
+          },
+          {
+            "date": "2024-04-06",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0056,
+            "volatility": 0.0128,
+            "range_position": 0.6596,
+            "trend": "bull"
+          }
+        ],
+        "social": {
+          "symbol": "BTCUSD",
+          "date": "2025-11-29",
+          "polarity": "up",
+          "strength": 0.394,
+          "score": 0.394,
+          "mention_volume": 3,
+          "volume_score": 0.15,
+          "top_keywords": [
+            "btc",
+            "bears",
+            "getting",
+            "rekt",
+            "liquidity"
+          ],
+          "notes": "BTC bears getting rekt, liquidity squeeze incoming. Funding green again!",
+          "source": "social_stream"
+        }
+      }
+    }
+  },
+  {
+    "symbol": "BTCUSD",
+    "date": "2025-11-29",
+    "heat_score": 0.739025,
+    "plan": {
+      "plan_id": "BTCUSD-2025-11-29-a2192d",
+      "symbol": "BTCUSD",
+      "date": "2025-11-29",
+      "direction": "short",
+      "entry": 25156.84,
+      "stop": 43902.96,
+      "target": -4836.95,
+      "confidence": 0.74,
+      "context": {
+        "trend": "bear",
+        "volatility": 0.02,
+        "momentum": -0.6569,
+        "news": {
+          "symbol": "BTCUSD",
+          "date": "2025-11-29",
+          "polarity": "up",
+          "strength": 0.9,
+          "risk_sentiment": "risk_on",
+          "notes": "FOMC dovish shift"
+        },
+        "similar_days": [
+          {
+            "date": "2024-04-10",
+            "regime_label": "bear_vol_low",
+            "momentum": -0.0078,
+            "volatility": 0.0163,
+            "range_position": 0.3083,
+            "trend": "bear"
+          },
+          {
+            "date": "2024-04-11",
+            "regime_label": "bear_vol_low",
+            "momentum": -0.0033,
+            "volatility": 0.0134,
+            "range_position": 0.3265,
+            "trend": "bear"
+          },
+          {
+            "date": "2024-04-09",
+            "regime_label": "bear_vol_low",
+            "momentum": -0.0095,
+            "volatility": 0.0173,
+            "range_position": 0.1641,
+            "trend": "bear"
+          },
+          {
+            "date": "2024-04-13",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0055,
+            "volatility": 0.0132,
+            "range_position": 0.5612,
+            "trend": "bull"
+          },
+          {
+            "date": "2024-04-06",
+            "regime_label": "bull_vol_low",
+            "momentum": 0.0056,
+            "volatility": 0.0128,
+            "range_position": 0.6596,
+            "trend": "bull"
+          }
+        ],
+        "social": {
+          "symbol": "BTCUSD",
+          "date": "2025-11-29",
+          "polarity": "up",
+          "strength": 0.394,
+          "score": 0.394,
+          "mention_volume": 3,
+          "volume_score": 0.15,
+          "top_keywords": [
+            "btc",
+            "bears",
+            "getting",
+            "rekt",
+            "liquidity"
+          ],
+          "notes": "BTC bears getting rekt, liquidity squeeze incoming. Funding green again!",
+          "source": "social_stream"
+        }
+      }
+    }
+  }
+]
